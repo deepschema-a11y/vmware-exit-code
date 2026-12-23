@@ -1,0 +1,9 @@
+# runbook.yaml
+- {step: 1, when: T-7d, do: confirm owners and window, gate: all signed}
+- {step: 2, when: T-2d, do: preflight script and backup restore test, gate: no failures}
+- {step: 3, when: T-1d, do: start seeding or export, gate: sync healthy}
+- {step: 4, when: T-0, do: stop application then machine, gate: confirmed off}
+- {step: 5, when: T+0, do: final sync and start on target, gate: boots}
+- {step: 6, when: T+0, do: technical checks then owner checks, gate: both pass}
+- {step: 7, when: T+1d, do: backup of new machine, gate: succeeded}
+- {step: 8, when: T+14d, do: delete old copy, gate: owner agrees}

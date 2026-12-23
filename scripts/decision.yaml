@@ -1,0 +1,8 @@
+# decision.yaml
+date: 2027-02-26
+chosen: platform B for general servers
+kept_on_vmware: [wms-db, until vendor certifies]
+reasons: [passed all questions, team could operate it, five year cost]
+accepted_gaps: [no automatic load balancing as before]
+review: 2027-09-01
+approved_by: [devika, finance director]

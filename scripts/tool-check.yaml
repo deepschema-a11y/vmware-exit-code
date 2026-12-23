@@ -1,0 +1,7 @@
+# tool-check.yaml
+tool: name and version
+needs_vddk: confirmed with vendor on date
+method: warm
+supported_source: ESXi 8.0 U3
+supported_target: platform and version
+rehearsed: false

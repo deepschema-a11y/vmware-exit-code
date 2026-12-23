@@ -1,0 +1,8 @@
+# build-rule.yaml
+from: 2027-04-01
+new_machines: built on the new platform
+exceptions:
+  - vendor supports only vSphere
+  - cluster member of a system not yet moved
+approver: devika
+review_exceptions: monthly

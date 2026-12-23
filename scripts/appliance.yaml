@@ -1,0 +1,6 @@
+# appliance.yaml
+name: phone-system
+vendor_image_for_target: requested
+config_backup: tested restore on spare
+licence: bound to MAC address, reissue needed
+cutover: change DNS then retire old

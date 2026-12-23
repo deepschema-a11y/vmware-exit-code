@@ -1,0 +1,9 @@
+# poc-plan.yaml
+duration_weeks: 4
+questions:
+  - {id: P-01, ask: ERP app server runs month end job, pass: within 10 percent of today}
+  - {id: P-02, ask: host failure restarts VMs, pass: under 5 minutes}
+  - {id: P-03, ask: full restore of 500 GB VM, pass: under 2 hours}
+  - {id: P-04, ask: patch a host with no VM outage, pass: yes}
+  - {id: P-05, ask: import 10 real VM copies, pass: all boot and pass owner checks}
+  - {id: P-06, ask: on call engineer fixes a seeded fault, pass: without vendor help}

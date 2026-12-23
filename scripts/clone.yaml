@@ -1,0 +1,12 @@
+# clone.yaml
+- hosts: localhost
+  tasks:
+    - name: clone from template
+      community.proxmox.proxmox_kvm:
+        api_host: "{{ pve_api_host }}"
+        api_user: "{{ pve_api_user }}"
+        api_token_id: "{{ pve_token_id }}"
+        api_token_secret: "{{ pve_token_secret }}"
+        node: pve1
+        clone: tmpl-linux
+        name: app-test-01
